@@ -24,7 +24,16 @@ const MEDIA_ITEMS = [
   { type: 'video', src: `${VID}/STAIRCASE.mp4`, title: 'Staircase Design', caption: 'Structural staircase solutions.' },
   { type: 'image', src: `${IMG}/STAIRCASE_1.png`, title: 'Staircase Detailing', caption: 'Accurate staircase design and reinforcement.' },
   { type: 'image', src: `${IMG}/STAIRCASE_2.png`, title: 'Staircase Detailing', caption: 'Practical engineering that moves projects forward.' },
-]
+
+  { type: 'image', src: `${IMG}/images/image1.jpeg`, title: 'Structural Drawings', caption: 'Detailed drawings for clear site execution.' },
+  { type: 'image', src: `${IMG}/images/image2.jpeg`, title: 'Reinforcement Detailing', caption: 'Accurate bar schedules and reinforcement layouts.' },
+  { type: 'image', src: `${IMG}/images/image3.jpeg`, title: 'Foundation Design', caption: 'Reliable foundation solutions for every soil condition.' },
+  { type: 'image', src: `${IMG}/images/image4.jpeg`, title: 'Column Layouts', caption: 'Optimized column placement for structural efficiency.' },
+  { type: 'image', src: `${IMG}/images/image5.jpeg`, title: 'Beam & Slab Plans', caption: 'Coordinated beam and slab plans that reduce rework.' },
+  { type: 'image', src: `${IMG}/images/image6.jpeg`, title: 'Detailing Sheets', caption: 'Construction-ready sheets that speed up approvals.' },
+  { type: 'image', src: `${IMG}/images/image7.jpeg`, title: 'Site Coordination', caption: 'Drawings aligned with site conditions for fewer errors.' },
+  { type: 'image', src: `${IMG}/images/image8.jpeg`, title: 'Engineering Deliverables', caption: 'Complete documentation from design to handover.' },
+];
 
 const IMAGE_DURATION = 2000 // ms each image stays on screen
 const SWIPE_THRESHOLD = 50 // px
@@ -323,13 +332,15 @@ function Section2() {
                     onEnded={() => total > 1 && next()}
                   />
                 ) : (
-                  <img
-                    src={item.src}
-                    alt={item.title || `Slide ${i + 1}`}
-                    className="w-full h-full object-contain lg:object-cover"
-                    decoding="async"
-                    draggable={false}
-                  />
+                  <div className="w-full h-full bg-[#f8f6f7] flex items-center justify-center">
+                    <img
+                      src={item.src}
+                      alt={item.title || `Slide ${i + 1}`}
+                      className="w-full h-full object-contain lg:object-contain"
+                      decoding="async"
+                      draggable={false}
+                    />
+                  </div>
                 )}
               </div>
             ))}

@@ -25,14 +25,14 @@ const MEDIA_ITEMS = [
   { type: 'image', src: `${IMG}/STAIRCASE_1.png`, title: 'Staircase Detailing', caption: 'Accurate staircase design and reinforcement.' },
   { type: 'image', src: `${IMG}/STAIRCASE_2.png`, title: 'Staircase Detailing', caption: 'Practical engineering that moves projects forward.' },
 
-  { type: 'image', src: `${IMG}/images/image1.jpeg`, title: 'Structural Drawings', caption: 'Detailed drawings for clear site execution.' },
-  { type: 'image', src: `${IMG}/images/image2.jpeg`, title: 'Reinforcement Detailing', caption: 'Accurate bar schedules and reinforcement layouts.' },
-  { type: 'image', src: `${IMG}/images/image3.jpeg`, title: 'Foundation Design', caption: 'Reliable foundation solutions for every soil condition.' },
-  { type: 'image', src: `${IMG}/images/image4.jpeg`, title: 'Column Layouts', caption: 'Optimized column placement for structural efficiency.' },
-  { type: 'image', src: `${IMG}/images/image5.jpeg`, title: 'Beam & Slab Plans', caption: 'Coordinated beam and slab plans that reduce rework.' },
-  { type: 'image', src: `${IMG}/images/image6.jpeg`, title: 'Detailing Sheets', caption: 'Construction-ready sheets that speed up approvals.' },
-  { type: 'image', src: `${IMG}/images/image7.jpeg`, title: 'Site Coordination', caption: 'Drawings aligned with site conditions for fewer errors.' },
-  { type: 'image', src: `${IMG}/images/image8.jpeg`, title: 'Engineering Deliverables', caption: 'Complete documentation from design to handover.' },
+  { type: 'image', src: `${IMG}/images/image1.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image2.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image3.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image4.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image5.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image6.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image7.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image8.jpeg`, title: '', caption: '' },
 ];
 
 const IMAGE_DURATION = 2000 // ms each image stays on screen

@@ -22,7 +22,7 @@ const body = { fontFamily: "'Poppins', sans-serif" };
 
 const facts = [
   { label: "Established", value: "14 April 2026" },
-  { label: "Based in", value: "Solapur, Maharashtra" },
+  { label: "Based in", value: "Maharashtra, India" },
   { label: "Focus", value: "Precast concrete engineering" },
   { label: "Service model", value: "Design & detailing consultancy" },
 ];

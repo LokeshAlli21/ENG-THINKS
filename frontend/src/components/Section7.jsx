@@ -12,10 +12,10 @@ import { Link } from "react-router-dom";
 const heading = { fontFamily: "'Montserrat', sans-serif" };
 
 const services = [
-  { title: "Production Drawings", text: "Manufacturing drawings for precast production teams." },
-  { title: "Erection Drawings", text: "Detailed installation drawings for site execution." },
-  { title: "Quantity Estimation", text: "Material quantity calculations and BOQ preparation." },
   { title: "Engineering Consultation", text: "Technical guidance throughout the project lifecycle." },
+  { title: "Quantity Estimation", text: "Material quantity calculations and BOQ preparation." },
+  { title: "Erection Drawings", text: "Detailed installation drawings for site execution." }, 
+  { title: "Production Drawings", text: "Manufacturing drawings for precast production teams." },
 ];
 
 const ArrowIcon = ({ className = "w-5 h-5" }) => (

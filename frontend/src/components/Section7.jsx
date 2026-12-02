@@ -12,10 +12,6 @@ import { Link } from "react-router-dom";
 const heading = { fontFamily: "'Montserrat', sans-serif" };
 
 const services = [
-  { title: "Structural Design Consultancy", text: "Complete structural design for precast concrete elements." },
-  { title: "Precast Detailing", text: "Detailed shop drawings and reinforcement drawings for precast components." },
-  { title: "Reinforcement Detailing", text: "Accurate reinforcement detailing for efficient fabrication and installation." },
-  { title: "Structural Analysis", text: "Structural calculations and design verification based on applicable engineering standards." },
   { title: "Production Drawings", text: "Manufacturing drawings for precast production teams." },
   { title: "Erection Drawings", text: "Detailed installation drawings for site execution." },
   { title: "Quantity Estimation", text: "Material quantity calculations and BOQ preparation." },

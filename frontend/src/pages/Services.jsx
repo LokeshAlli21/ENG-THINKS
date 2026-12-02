@@ -52,10 +52,6 @@ const groups = [
         text: "Preparation of detailed shop drawings and reinforcement drawings for precast components.",
       },
       {
-        title: "Reinforcement Detailing",
-        text: "Accurate reinforcement detailing for efficient fabrication and installation.",
-      },
-      {
         title: "Production Drawings",
         text: "Preparation of manufacturing drawings for precast production teams.",
       },

@@ -144,7 +144,7 @@ function PrecastDrawing() {
           <path d="M171 520H429M171 510v20M429 510v20" />
           <path d="M171 520l8-4v8zM429 520l-8-4v8z" fill="var(--d)" />
         </g>
-        <text x="300" y="525" className={body} fill="#fff" fontSize="12" fontWeight="500" textAnchor="middle">6000</text>
+        <text x="300" y="525" className={body} fill="#fff" fontSize="12" fontWeight="500" textAnchor="middle">60 feet</text>
       </g>
 
       {/* Height dimension */}
@@ -153,7 +153,7 @@ function PrecastDrawing() {
           <path d="M62 122V300M62 340V490M52 122h20M52 490h20" />
           <path d="M62 122l-4 8h8zM62 490l-4-8h8z" fill="var(--d)" />
         </g>
-        <text x="62" y="325" className={body} fill="#fff" fontSize="12" fontWeight="500" textAnchor="middle" transform="rotate(-90 62 320)">7200</text>
+        <text x="62" y="325" className={body} fill="#fff" fontSize="12" fontWeight="500" textAnchor="middle" transform="rotate(-90 62 320)">72 feet</text>
       </g>
 
       {/* Reinforcement section callout */}
@@ -177,7 +177,7 @@ function PrecastDrawing() {
         <rect x="396" y="40" width="168" height="52" fill="rgba(255,255,255,0.05)" stroke="var(--d)" strokeOpacity="0.6" />
         <line x1="396" y1="62" x2="564" y2="62" stroke="var(--d)" strokeOpacity="0.6" />
         <rect x="396" y="40" width="5" height="52" fill="var(--accent)" />
-        <text x="412" y="56" className={body} fontSize="10.5" fontWeight="600" fill="#fff">{COMPANY} / PRECAST FRAME A</text>
+        <text x="412" y="56" className={body} fontSize="10.5" fontWeight="600" fill="#fff">PRECAST FRAME A</text>
         <text x="412" y="80" className={body} fontSize="10.5" fill="#fff" fillOpacity="0.65">Shop drawing, Rev 03</text>
       </g>
     </svg>

@@ -87,6 +87,14 @@ const icons = {
       <path d="M6 36L58 6" strokeDasharray="3 3" />
     </Icon>
   ),
+  foundation: (
+    <Icon>
+      <path d="M2 36H62" />
+      <rect x="28" y="6" width="8" height="22" />
+      <rect x="14" y="28" width="36" height="8" />
+      <path d="M18 32H46" strokeDasharray="2 3" />
+    </Icon>
+  ),
   culvert: (
     <Icon>
       <path d="M2 36H62" />
@@ -140,6 +148,7 @@ const groups = [
   {
     title: "Structural elements",
     items: [
+      { name: "Foundations", icon: icons.foundation },
       { name: "Wall panels", icon: icons.wallPanel },
       { name: "Columns", icon: icons.column },
       { name: "Beams", icon: icons.beam },

@@ -564,7 +564,7 @@ export default function ContactUs() {
                       value={form.phone}
                       onChange={handleChange}
                       onBlur={handleBlur}
-                      placeholder="98765 43210"
+                      placeholder="Enter Phone number"
                       aria-invalid={!!errors.phone}
                       aria-describedby={errors.phone || errors.country ? "phone-error" : undefined}
                       className="min-w-0 flex-1 rounded-r-xl bg-transparent px-4 text-[15px] text-slate-900 placeholder:text-slate-400 focus:outline-none"

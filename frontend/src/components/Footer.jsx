@@ -6,10 +6,14 @@ import { Link } from "react-router-dom";
   below and import them instead, e.g.
   import { COMPANY, DEFAULT_NAVS, SERVICES } from "./Navbar";
 */
+
+const env = import.meta.env;
+
 const COMPANY = "ENG THINKS";
 const LOGO_SRC = "/logo.png";
-const PHONE_DISPLAY = ""; // temporarily hidden: +91 77985 67781
-const PHONE_TEL = ""; // +91 77985 67781
+const PHONE_DISPLAY = env.VITE_CONTACT_PHONE || "";
+const PHONE_TEL = env.VITE_CONTACT_PHONE || "";
+const COMPANY_LOCATION = env.VITE_COMPANY_LOCATION || "";
 
 const DEFAULT_NAVS = [
   { label: "Home", path: "/" },
@@ -124,7 +128,7 @@ export default function Footer({
             <div className="mt-6 space-y-2 text-sm">
               <p className="flex items-center gap-2">
                 <span className="h-1.5 w-1.5 rounded-full bg-orange-500" />
-                Maharashtra, India
+                {COMPANY_LOCATION || ""}
               </p>
               {PHONE_DISPLAY && (
                 <a

@@ -11,7 +11,7 @@ const navs = [
   { path: '/', label: 'Home' },
   { path: '/aboutus', label: 'About Us' },
   { path: '/services', label: 'Services' },
-  { path: '/projects', label: 'Projects' },
+  // { path: '/projects', label: 'Projects' },
   { path: '/contactus', label: 'Contact Us' },
 ]
 

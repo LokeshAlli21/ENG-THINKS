@@ -15,24 +15,24 @@ const VID = '/media'
    - title / caption: optional text shown with the slide
 ------------------------------------------------------------------- */
 const MEDIA_ITEMS = [
-  { type: 'video', src: `${VID}/Beam.mp4`, title: 'Beam Design', caption: 'Accurate beam design and detailing.' },
-  { type: 'image', src: `${IMG}/SLAB_1.png`, title: 'Slab Detailing', caption: 'Precise slab layouts for faster construction.' },
+  { type: 'video', src: `${VID}/Beam.mp4`, title: 'Precast Beam', caption: 'Supports floor and roof loads.' },
+  { type: 'image', src: `${IMG}/SLAB_1.png`, title: 'Precast Hollow Core Slab', caption: 'Lightweight, high-strength slabs for faster and more efficient construction' },
   { type: 'image', src: `${IMG}/SLAB_2.png`, title: 'Slab Detailing', caption: 'Clear drawings that reduce site errors.' },
-  { type: 'video', src: `${VID}/SLAB.mp4`, title: 'Slab Walkthrough', caption: 'From design to detailing.' },
+  { type: 'video', src: `${VID}/SLAB.mp4`, title: 'Hollow Core Slab', caption: 'Creates lightweight floor and roof systems.' },
   { type: 'image', src: `${IMG}/SLAB_3.png`, title: 'Slab Detailing', caption: 'Practical solutions for modern construction.' },
   { type: 'image', src: `${IMG}/SLAB_4.png`, title: 'Slab Detailing', caption: 'Built for speed, safety and efficiency.' },
   { type: 'video', src: `${VID}/STAIRCASE.mp4`, title: 'Staircase Design', caption: 'Structural staircase solutions.' },
   { type: 'image', src: `${IMG}/STAIRCASE_1.png`, title: 'Staircase Detailing', caption: 'Accurate staircase design and reinforcement.' },
-  { type: 'image', src: `${IMG}/STAIRCASE_2.png`, title: 'Staircase Detailing', caption: 'Practical engineering that moves projects forward.' },
+  { type: 'image', src: `${IMG}/STAIRCASE_2.png`, title: 'Precast Staircase', caption: 'Provides access between building floors.' },
 
-  { type: 'image', src: `${IMG}/images/image1.jpeg`, title: '', caption: '' },
-  { type: 'image', src: `${IMG}/images/image2.jpeg`, title: '', caption: '' },
-  { type: 'image', src: `${IMG}/images/image3.jpeg`, title: '', caption: '' },
-  { type: 'image', src: `${IMG}/images/image4.jpeg`, title: '', caption: '' },
-  { type: 'image', src: `${IMG}/images/image5.jpeg`, title: '', caption: '' },
-  { type: 'image', src: `${IMG}/images/image6.jpeg`, title: '', caption: '' },
-  { type: 'image', src: `${IMG}/images/image7.jpeg`, title: '', caption: '' },
-  { type: 'image', src: `${IMG}/images/image8.jpeg`, title: '', caption: '' },
+  { type: 'image', src: `${IMG}/images/image1.jpeg`, title: 'Precast Wall Panel', caption: 'Precision-engineered wall panels for faster, stronger, and smarter construction' },
+  { type: 'image', src: `${IMG}/images/image2.jpeg`, title: 'Precast Wall Panel', caption: 'Separates spaces and may carry structural loads.' },
+  { type: 'image', src: `${IMG}/images/image3.jpeg`, title: 'Head Walls', caption: 'Robust precast headwalls built for superior structural performance' },
+  { type: 'image', src: `${IMG}/images/image4.jpeg`, title: 'Lifting & Installation', caption: 'Seamless lifting and installation for efficient, time-saving construction' },
+  { type: 'image', src: `${IMG}/images/image5.jpeg`, title: 'Compound Wall', caption: 'Secure, durable, and aesthetically designed precast boundary solutions' },
+  { type: 'image', src: `${IMG}/images/image6.jpeg`, title: 'Modular Block', caption: 'Versatile modular solutions designed for strength, stability, and durability' },
+  { type: 'image', src: `${IMG}/images/image7.jpeg`, title: 'Underground Manhole Structure', caption: 'Engineered underground solutions for reliable infrastructure development' },
+  { type: 'image', src: `${IMG}/images/image8.jpeg`, title: 'Precast Wall Panel', caption: 'Precision-engineered wall panels for faster, stronger, and smarter construction' },
 ];
 
 const IMAGE_DURATION = 2000 // ms each image stays on screen

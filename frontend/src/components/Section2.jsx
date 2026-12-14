@@ -16,11 +16,8 @@ const VID = '/media'
 ------------------------------------------------------------------- */
 const MEDIA_ITEMS = [
   { type: 'video', src: `${VID}/Beam.mp4`, title: 'Precast Beam', caption: 'Supports floor and roof loads.' },
-  { type: 'image', src: `${IMG}/SLAB_1.png`, title: 'Precast Hollow Core Slab', caption: 'Lightweight, high-strength slabs for faster and more efficient construction' },
-  { type: 'image', src: `${IMG}/SLAB_2.png`, title: 'Slab Detailing', caption: 'Clear drawings that reduce site errors.' },
   { type: 'video', src: `${VID}/SLAB.mp4`, title: 'Hollow Core Slab', caption: 'Creates lightweight floor and roof systems.' },
-  { type: 'image', src: `${IMG}/SLAB_3.png`, title: 'Slab Detailing', caption: 'Practical solutions for modern construction.' },
-  { type: 'image', src: `${IMG}/SLAB_4.png`, title: 'Slab Detailing', caption: 'Built for speed, safety and efficiency.' },
+  { type: 'image', src: `${IMG}/SLAB_3.png`, title: 'Precast Hollow Core Slab', caption: 'Lightweight, high-strength slabs for faster and more efficient construction' },
   { type: 'video', src: `${VID}/STAIRCASE.mp4`, title: 'Staircase Design', caption: 'Structural staircase solutions.' },
   { type: 'image', src: `${IMG}/STAIRCASE_1.png`, title: 'Staircase Detailing', caption: 'Accurate staircase design and reinforcement.' },
   { type: 'image', src: `${IMG}/STAIRCASE_2.png`, title: 'Precast Staircase', caption: 'Provides access between building floors.' },
